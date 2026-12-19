@@ -1,0 +1,57 @@
+SAM: Good morning, this is Hacker News Daily for Wednesday, December ninth, twenty twenty-six. I'm Sam.
+
+AVA: And I'm Ava. We start with the biggest story on the front page: Google has released Nano Banana three, the next version of its image generation model. It's already passed a thousand points, so it clearly struck a nerve.
+
+SAM: What are people finding when they actually use it?
+
+AVA: Mostly that it's better at images that have to make sense. One commenter asked for a diagram of cars doing a zipper merge. Earlier models produced what he called scenes of carnage, with cars spinning in circles and steering into ditches. This time the diagram was correct. Another commenter built a quick head-to-head voting site against the previous version. Nano Banana three won about sixty percent of several hundred votes, but it kept some old quirks. Asked for a cockatoo juggling three oranges, both models drew four. Others weren't impressed: one said it still fails his test of drawing common sailing knots. A few said they prefer having AI write code that renders an image, in Blender or as SVG, because the result is reproducible.
+
+SAM: Four oranges. Close enough for art, maybe. Over to you for something more reflective.
+
+AVA: Go ahead.
+
+SAM: A LessWrong essay about Donald Knuth's lecture, "Claude and The Art of Computer Programming," drew more than five hundred comments. The essay looks at the legendary computer scientist working alongside AI, with Knuth and his peers described as acting as "corresponding secretaries for their bots." The top comment wasn't about the argument at all. It praised the writing, saying not a single word felt wasted. Another commenter said the line about secretaries was humbling but fitting, because the higher you rise, the more your job is keeping work aligned with goals rather than doing it yourself. Someone else enjoyed the irony that the lecture was held in an auditorium named after NVIDIA rather than in the computer science building. A gentler comment compared Knuth to an old master watching the Surrealists arrive, thinking, "That isn't how I work, but there's something interesting there."
+
+AVA: That's a generous way to watch your field change. It leads straight into one of the most personal threads of the day.
+
+SAM: The burnout post.
+
+AVA: Yes. An Ask HN titled "I'm burned out" gathered over eight hundred points. The author says AI and agentic coding let them build more than ever, yet they've never been so exhausted. They can't keep up, their attention is scattered, and even when they ship something good, nobody notices, because everyone is flooded with new things. The replies were warm and practical. One commenter said they recovered by keeping work in a box, both in hours and in how much it defines their identity. Another described burnout as an imbalance: you put in more than you get back. AI may reduce the effort, but it can also cut off the satisfaction you used to get from the work. A third said they nearly lost their marriage to a year of nonstop building, and that cutting things out has restored a sense of gratitude. And one suggested two cures for the distribution problem: build for yourself first, and think hyper-local.
+
+SAM: Write the book you'd want to read. Good advice beyond software, too.
+
+AVA: Absolutely. Sam, you have the numbers.
+
+SAM: I do. OpenRouter, which routes requests across many AI providers, published its State of AI twenty twenty-six report. The standout finding is that more than half of enterprises used more tokens in November than in June, yet nearly a third saw their spending fall. Models are getting cheaper, and customers switch between them faster than ever. Commenters urged some caution. One pointed out that OpenRouter peaks at roughly two hundred fifty trillion tokens a week, while the whole market runs at nearly five hundred trillion a day, so it's a small window. Another said part of the reason open models rank so highly is that some Chinese models are very verbose and repeat tool calls many times. One commenter went off on a tangent: why have we never heard of a frontier model's weights leaking, when they're copied onto so many GPUs?
+
+AVA: Good question. And cheaper models feed directly into our next story.
+
+SAM: Local models.
+
+AVA: Right. A blog post asking "Local LLM development is here?" drew more than three hundred comments. The claim is that open-weight models you run on your own hardware are now good enough for real coding. One commenter said this year's Qwen models crossed that line for him, producing decent code in niche languages on ten-year-old hardware. Another warned that a popular Qwen model has a serious failure mode, though it's still handy for scripts, CSS, and Python. The main pushback was about economics. One developer said that if a weaker model makes a mistake, the time spent fixing it costs far more than a few hundred dollars a month in tokens. Others think prices for the big AI services will rise and hardware will get cheaper, which would make running models locally even more attractive.
+
+SAM: Here's something you can actually look at. Niantic Spatial, the mapping company spun out of the Pokémon Go maker, announced Vega. It builds large-scale 3D reconstructions of the real world. The demo that impressed commenters most was the entire city of San Francisco as one seamless model. One commenter called it the supercharged Google Earth he's always wanted. Game developers imagined flight simulators with backgrounds that stretch for miles. A robotics-minded commenter asked how Vega handles spaces that change over time. There were sour notes, too. One person said it was sad that game players unknowingly helped train models that may be used for military purposes. Another complained that clicking "Decline" on the cookie banner started the page's ambient audio playing.
+
+AVA: Ugh. Every web designer, please take note.
+
+SAM: Now, cryptography.
+
+AVA: A University of Michigan researcher has written a heartfelt essay arguing that restricting the use of AI models for cryptography research is a mistake. The top comment quoted Bruce Schneier from two thousand four: secrecy usually provides only a false sense of security. Several commenters said the restrictions won't work in practice anyway, since anyone can rent GPUs and run an open model with its safeguards removed, and open models trail the best commercial ones by only a few months. One commenter guessed the restrictions are temporary, buying time for banks and other institutions to upgrade their encryption.
+
+SAM: And that encryption upgrade is our next story.
+
+AVA: Go on.
+
+SAM: Chrome has switched the signing of its configuration updates from the elliptic curve P two fifty-six to a hybrid that combines it with the post-quantum scheme MLDSA. Commenters noted the change came eleven days before a related NSA statement, which fuelled speculation. A newer reader asked what the downside of post-quantum cryptography is, and the short answer is larger signatures and keys. The sharpest comment called the timing bizarre. A recent paper from Anthropic described quantum algorithms that target lattice systems, including MLDSA. The commenter was careful to say this doesn't make MLDSA weaker than the curve it's paired with, but found the choice odd at this moment. A related post on the Ed448 curve sparked a similar debate. One commenter wondered whether recent elliptic curve worries are pushing people toward the wrong curves. Another simply asked where they could even use Ed448, since SSH, browsers, and WireGuard don't support it.
+
+AVA: Staying with proofs and guarantees: Google released Anneal, a tool for formally verifying Rust programs using the Lean four proof assistant. One commenter is building formal verification of SQL in Lean, and argued that together the two could lead to fully verified Rust applications that use databases. Another described using AI to decompile old games by proving that rewritten code behaves exactly like the original assembly. A sharper critique pointed out that in this alpha release, specifications live in separate Lean files, and asked what programmers will actually have to write. Will it be loop invariants, struct invariants? Others asked how it compares with Aeneas, an existing Rust verification framework.
+
+SAM: Something practical next. Cloudflare's command line tool, simply called cf, has reached version one point oh. The product manager says it can do everything you'd normally log into the dashboard for. Commenters pointed out what that means: AI coding agents can now configure every Cloudflare feature. One said read-only tokens make it ideal for agents debugging problems. Another was glad to avoid the browser, because opening one means fighting the urge to check Hacker News. There was also gossip that Cloudflare's booth was removed at the last minute from Amazon's re:Invent conference last week.
+
+AVA: Ha, the browser problem. I know it well. Now for some science. Construction Physics asks why big pharmaceutical companies abandoned antibiotics. Commenters were surprised to learn that ten of the fourteen natural antibiotic classes discovered between nineteen forty-three and nineteen sixty came from screening soil, not from mold. Some pushed back, saying the article leaves out how heavy antibiotic use in livestock sped up resistance. Others proposed fixes, such as extending patents until a new drug has earned back a multiple of its development cost. The bleak insight: if you discover a great new antibiotic, the smartest move may be to lock it away, which means it never makes money.
+
+SAM: And finally, an old technology returns. Kodak is bringing back microfilm for long-term records storage. One commenter said their county recorder abandoned its microfilm writer six months ago because film was unavailable, and wishes they had waited. Another wondered whether Kodak has solved the problem with older Kalvar film, which slowly released acid fumes. The best insight: digital archives survive only if someone keeps maintaining them, while silver film needs only light and a lens, even centuries from now.
+
+AVA: That's Hacker News Daily for today. I'm Ava.
+
+SAM: And I'm Sam. Take care of yourselves, and we'll see you tomorrow.
